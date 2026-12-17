@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.9
+
+- Made for Survival Log 1.2.24330.
+
 ## 0.4.8
 
 - Small speed up: the mod checks the frame in a cheaper way.
