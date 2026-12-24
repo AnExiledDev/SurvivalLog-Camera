@@ -1,0 +1,169 @@
+{
+  "format": 1,
+  "language": "ko-KR",
+  "name": "한국어",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "Camera.about.Name": {
+      "en": "Camera",
+      "zh": "自由镜头",
+      "text": "Camera"
+    },
+    "Camera.about.Description": {
+      "en": "Turn the camera all the way around your character, tilt it, raise and lower it, and move it closer or further away. It stays where you put it until you press the center camera key.",
+      "zh": "让镜头绕着角色转一整圈，还能倾斜、升高、降低，拉近或拉远。镜头会留在你放的位置，直到你按下镜头跟随键。",
+      "text": "카메라를 캐릭터 주위로 한 바퀴 돌리고, 기울이고, 올리고 내리고, 가까이 또는 멀리 옮길 수 있습니다. 카메라 중앙 맞춤 키를 누를 때까지 카메라는 놓아둔 자리에 그대로 있습니다."
+    },
+    "Camera.config.Height.Min": {
+      "en": "How far the lower key (PageDown by default) may take the camera below the game's height, in metres, from 0 to -50.",
+      "zh": "降低键（默认 PageDown）最多能把镜头降到游戏原本高度以下多少米，范围 0 到 -50。",
+      "text": "내리기 키(기본 PageDown)로 카메라를 게임 기본 높이보다 얼마나 아래까지 내릴 수 있는지 정합니다. 단위는 미터이며, 범위는 0부터 -50까지입니다."
+    },
+    "Camera.config.Height.Max": {
+      "en": "How far the raise key (PageUp by default) may lift the camera above the game's height, in metres, from 0 to 100.",
+      "zh": "升高键（默认 PageUp）最多能把镜头升到游戏原本高度以上多少米，范围 0 到 100。",
+      "text": "올리기 키(기본 PageUp)로 카메라를 게임 기본 높이보다 얼마나 위까지 올릴 수 있는지 정합니다. 단위는 미터이며, 범위는 0부터 100까지입니다."
+    },
+    "Camera.config.Height.Speed": {
+      "en": "How fast the raise and lower keys move the camera, in metres a second, from 0.1 to 100.",
+      "zh": "升高键和降低键移动镜头的速度，单位是米每秒，范围 0.1 到 100。",
+      "text": "올리기 키와 내리기 키로 카메라가 움직이는 속도입니다. 단위는 초당 미터이며, 범위는 0.1부터 100까지입니다."
+    },
+    "Camera.config.Keys.RotateLeftKey": {
+      "en": "The key that turns the camera left. It does nothing while [Rotate] Enabled is off. Game means the game's rotate-left key, which is Period (.) unless you changed it in the game's key settings. A key the game or another mod already uses is turned off. You can also write a Unity key name such as F, Keypad8 or Mouse3, or None to turn it off.",
+      "zh": "让镜头向左转的键。[Rotate] 中的 Enabled 关闭时不起作用。Game 表示使用游戏的镜头左转键，默认是 Period（.），除非你在游戏设置的按键页改过。游戏或其他模组已经在用的键会被关闭。也可以填 Unity 按键名，例如 F、Keypad8 或 Mouse3，填 None 则关闭。",
+      "text": "카메라를 왼쪽으로 돌리는 키입니다. [Rotate]의 Enabled가 꺼져 있으면 작동하지 않습니다. Game은 게임의 왼쪽 회전 키를 뜻하며, 게임의 키 설정에서 바꾸지 않았다면 Period (.)입니다. 게임이나 다른 모드가 이미 쓰는 키를 고르면 이 키는 꺼집니다. F, Keypad8, Mouse3 같은 Unity 키 이름을 적거나, None을 적어 끌 수도 있습니다."
+    },
+    "Camera.config.Keys.RotateRightKey": {
+      "en": "The key that turns the camera right. It does nothing while [Rotate] Enabled is off. Game means the game's rotate-right key, which is Comma (,) unless you changed it in the game's key settings. A key the game or another mod already uses is turned off. None turns it off.",
+      "zh": "让镜头向右转的键。[Rotate] 中的 Enabled 关闭时不起作用。Game 表示使用游戏的镜头右转键，默认是 Comma（,），除非你在游戏设置的按键页改过。游戏或其他模组已经在用的键会被关闭。填 None 则关闭。",
+      "text": "카메라를 오른쪽으로 돌리는 키입니다. [Rotate]의 Enabled가 꺼져 있으면 작동하지 않습니다. Game은 게임의 오른쪽 회전 키를 뜻하며, 게임의 키 설정에서 바꾸지 않았다면 Comma (,)입니다. 게임이나 다른 모드가 이미 쓰는 키를 고르면 이 키는 꺼집니다. None이면 끕니다."
+    },
+    "Camera.config.Keys.TiltUpKey": {
+      "en": "The key that tilts the camera steeper, toward looking straight down. It does nothing while [Rotate] Enabled is off. A key the game or another mod already uses is turned off. None turns it off.",
+      "zh": "让镜头变陡（更接近垂直向下看）的键。[Rotate] 中的 Enabled 关闭时不起作用。游戏或其他模组已经在用的键会被关闭。填 None 则关闭。",
+      "text": "카메라를 더 가파르게, 바로 위에서 내려다보는 쪽으로 기울이는 키입니다. [Rotate]의 Enabled가 꺼져 있으면 작동하지 않습니다. 게임이나 다른 모드가 이미 쓰는 키를 고르면 이 키는 꺼집니다. None이면 끕니다."
+    },
+    "Camera.config.Keys.TiltDownKey": {
+      "en": "The key that tilts the camera flatter, toward the horizon. It does nothing while [Rotate] Enabled is off. A key the game or another mod already uses is turned off. None turns it off.",
+      "zh": "让镜头变平（更接近水平线）的键。[Rotate] 中的 Enabled 关闭时不起作用。游戏或其他模组已经在用的键会被关闭。填 None 则关闭。",
+      "text": "카메라를 더 완만하게, 수평선 쪽으로 기울이는 키입니다. [Rotate]의 Enabled가 꺼져 있으면 작동하지 않습니다. 게임이나 다른 모드가 이미 쓰는 키를 고르면 이 키는 꺼집니다. None이면 끕니다."
+    },
+    "Camera.config.Keys.RaiseKey": {
+      "en": "The key that lifts the camera. A key the game or another mod already uses is turned off. None turns it off.",
+      "zh": "升高镜头的键。游戏或其他模组已经在用的键会被关闭。填 None 则关闭。",
+      "text": "카메라를 올리는 키입니다. 게임이나 다른 모드가 이미 쓰는 키를 고르면 이 키는 꺼집니다. None이면 끕니다."
+    },
+    "Camera.config.Keys.LowerKey": {
+      "en": "The key that lowers the camera. A key the game or another mod already uses is turned off. None turns it off.",
+      "zh": "降低镜头的键。游戏或其他模组已经在用的键会被关闭。填 None 则关闭。",
+      "text": "카메라를 내리는 키입니다. 게임이나 다른 모드가 이미 쓰는 키를 고르면 이 키는 꺼집니다. None이면 끕니다."
+    },
+    "Camera.config.Keys.ResetKey": {
+      "en": "The key that resets the camera's angle, height and zoom to default. A key the game or another mod already uses is turned off. None turns it off.",
+      "zh": "把镜头的角度、高度和缩放恢复默认的键。游戏或其他模组已经在用的键会被关闭。填 None 则关闭。",
+      "text": "카메라의 각도, 높이, 확대를 기본값으로 되돌리는 키입니다. 게임이나 다른 모드가 이미 쓰는 키를 고르면 이 키는 꺼집니다. None이면 끕니다."
+    },
+    "Camera.config.Keys.CenterKeyResetsView": {
+      "en": "When you press the game's center camera key (Space by default, or G with Time Control), also reset the camera's angle, height and zoom to default.",
+      "zh": "按下游戏的镜头跟随键（默认 Space，装了 Time Control 时为 G）时，同时把镜头的角度、高度和缩放恢复默认。",
+      "text": "게임의 카메라 중앙 맞춤 키(기본 Space, Time Control이 있으면 G)를 누르면 카메라의 각도, 높이, 확대도 기본값으로 되돌립니다."
+    },
+    "Camera.config.Rotate.Enabled": {
+      "en": "Turn the camera all the way around your character and tilt it up and down. To turn, hold the middle mouse button and drag, or hold the game's rotate keys, Period (.) and Comma (,). To tilt, drag up and down, or hold Insert or Delete. When this is off, only the game's rotate keys turn the camera, the same as without the mod, and you can't tilt it. Raising and lowering still work.",
+      "zh": "让镜头绕着角色转一整圈，并可上下倾斜。转动：按住鼠标中键拖动，或按住游戏的镜头转向键 Period（.）和 Comma（,）。倾斜：上下拖动，或按住 Insert 或 Delete。关闭后，只有游戏的镜头转向键能转动镜头，和没装模组时一样，也不能倾斜。升高和降低仍然可用。",
+      "text": "카메라를 캐릭터 주위로 한 바퀴 돌리고 위아래로 기울일 수 있습니다. 돌리려면 마우스 가운데 버튼을 누른 채 끌거나, 게임의 회전 키인 Period (.)와 Comma (,)를 누르고 있으세요. 기울이려면 위아래로 끌거나 Insert 또는 Delete를 누르고 있으세요. 끄면 모드가 없을 때처럼 게임의 회전 키로만 카메라를 돌릴 수 있고, 기울일 수는 없습니다. 올리기와 내리기는 계속 작동합니다."
+    },
+    "Camera.config.Rotate.MouseButton": {
+      "en": "The mouse button you hold and drag to turn and tilt the camera: Middle, Right or None. Drag left and right to turn, up and down to tilt. Dragging with this button no longer moves the camera across the map.",
+      "zh": "按住并拖动来转动和倾斜镜头的鼠标键：Middle（中键）、Right（右键）或 None（不用鼠标）。左右拖动转向，上下拖动倾斜。用这个键拖动时，不再平移镜头。",
+      "text": "누른 채 끌어서 카메라를 돌리고 기울이는 마우스 버튼입니다. Middle(가운데), Right(오른쪽), None(사용 안 함) 중에서 고릅니다. 좌우로 끌면 돌아가고, 위아래로 끌면 기울어집니다. 이 버튼으로 끌어도 더 이상 카메라가 지도 위를 이동하지 않습니다."
+    },
+    "Camera.config.Rotate.MouseSensitivity": {
+      "en": "How many degrees the camera turns for each pixel you drag, from 0.01 to 5. Higher turns faster.",
+      "zh": "每拖动一个像素，镜头转动多少度，范围 0.01 到 5。数值越大，转得越快。",
+      "text": "1픽셀을 끌 때마다 카메라가 몇 도 돌아가는지 정합니다. 범위는 0.01부터 5까지입니다. 높을수록 빨리 돌아갑니다."
+    },
+    "Camera.config.Rotate.InvertX": {
+      "en": "Turn the other way when you drag left and right.",
+      "zh": "左右拖动时，反方向转动。",
+      "text": "좌우로 끌 때 반대 방향으로 돌립니다."
+    },
+    "Camera.config.Rotate.InvertY": {
+      "en": "Tilt the other way when you drag up and down.",
+      "zh": "上下拖动时，反方向倾斜。",
+      "text": "위아래로 끌 때 반대 방향으로 기울입니다."
+    },
+    "Camera.config.Rotate.YawLimit": {
+      "en": "How far the camera may turn to each side of the game's angle, in degrees. 0 lets it turn all the way round.",
+      "zh": "镜头从游戏原本的角度向左右各能转多少度。0 表示可以转一整圈。",
+      "text": "카메라가 게임 기본 각도에서 좌우로 각각 몇 도까지 돌 수 있는지 정합니다. 0이면 한 바퀴를 다 돌 수 있습니다."
+    },
+    "Camera.config.Rotate.PitchMin": {
+      "en": "The flattest the camera may look, in degrees below the horizon, from 5 to 89. The game's angle is always allowed.",
+      "zh": "镜头最平能到的角度，即低于水平线多少度，范围 5 到 89。游戏原本的角度总是允许的。",
+      "text": "카메라를 가장 완만하게 기울였을 때의 각도입니다. 수평선 아래로 몇 도인지 적으며, 범위는 5부터 89까지입니다. 게임 기본 각도는 언제나 쓸 수 있습니다."
+    },
+    "Camera.config.Rotate.PitchMax": {
+      "en": "The steepest the camera may look, in degrees below the horizon, from 5 to 89. 90 would be straight down.",
+      "zh": "镜头最陡能到的角度，即低于水平线多少度，范围 5 到 89。90 是垂直向下看。",
+      "text": "카메라를 가장 가파르게 기울였을 때의 각도입니다. 수평선 아래로 몇 도인지 적으며, 범위는 5부터 89까지입니다. 90이면 바로 위에서 내려다보는 각도입니다."
+    },
+    "Camera.config.Rotate.KeyRotateSpeed": {
+      "en": "How fast the rotate keys (Period and Comma by default) turn the camera, in degrees a second, from 1 to 720.",
+      "zh": "转向键（默认 Period 和 Comma）转动镜头的速度，单位是度每秒，范围 1 到 720。",
+      "text": "회전 키(기본 Period와 Comma)로 카메라가 돌아가는 속도입니다. 단위는 초당 도이며, 범위는 1부터 720까지입니다."
+    },
+    "Camera.config.Rotate.KeyTiltSpeed": {
+      "en": "How fast the tilt keys (Insert and Delete by default) tilt the camera, in degrees a second, from 1 to 720.",
+      "zh": "倾斜键（默认 Insert 和 Delete）倾斜镜头的速度，单位是度每秒，范围 1 到 720。",
+      "text": "기울이기 키(기본 Insert와 Delete)로 카메라가 기울어지는 속도입니다. 단위는 초당 도이며, 범위는 1부터 720까지입니다."
+    },
+    "Camera.config.Rotate.AllowInBuildMode": {
+      "en": "Keep your turned view in build mode, and keep turning and tilting there. When this is off, the view eases back to the game's angle while you build, and your view comes back when you leave build mode.",
+      "zh": "在规划模式中保留你转好的视角，也可以继续转动和倾斜。关闭后，规划时镜头会慢慢回到游戏原本的角度，退出规划模式后再回到你的视角。",
+      "text": "건축 모드에서도 돌려 둔 시점을 유지하고, 계속 돌리고 기울일 수 있습니다. 끄면 건축하는 동안 시점이 게임 기본 각도로 부드럽게 돌아가고, 건축 모드를 나가면 원래 시점으로 되돌아옵니다."
+    },
+    "Camera.config.Smoothing.Rate": {
+      "en": "How quickly the camera catches up to where you turned it, from 0 to 60. Higher is snappier, and 0 moves it at once.",
+      "zh": "镜头跟上你转到的位置有多快，范围 0 到 60。数值越大越干脆，0 表示立刻到位。",
+      "text": "카메라가 돌린 위치를 얼마나 빨리 따라오는지 정합니다. 범위는 0부터 60까지입니다. 높을수록 빠르게 반응하고, 0이면 즉시 움직입니다."
+    },
+    "Camera.config.Snap.OnlyCenterKeyFollows": {
+      "en": "Once you have moved the camera away from your character, only the game's center camera key (Space by default, or G with Time Control) and the camera button on the screen bring it back to them. Stairs and ladders, closing a menu, leaving build mode after moving or placing something and the game's rotate keys all leave the camera where it is, on any floor. Cutscenes, photo mode, starting a game, the tutorial and travelling to another map still move the camera like they normally do. While this is on, StayOnStairs, StayAfterMenuClose and StayAfterBuildMode make no difference. When it is off, those three settings decide.",
+      "zh": "你把镜头从角色身上移开后，只有游戏的镜头跟随键（默认 Space，装了 Time Control 时为 G）和屏幕上的镜头按钮能把镜头带回角色身上。在任何楼层，走楼梯或爬梯子、关闭菜单、移动或摆放物件后退出规划模式，以及按游戏的镜头转向键，都会让镜头留在原处。过场动画、拍照模式、进入游戏、新手引导和前往其他地图时，镜头仍会照常移动。开启时，StayOnStairs、StayAfterMenuClose 和 StayAfterBuildMode 不起作用。关闭后，由这三项决定。",
+      "text": "카메라를 캐릭터에게서 떨어뜨려 놓으면, 게임의 카메라 중앙 맞춤 키(기본 Space, Time Control이 있으면 G)와 화면의 카메라 버튼으로만 캐릭터에게 돌아옵니다. 계단이나 사다리를 이용할 때, 메뉴를 닫을 때, 물건을 옮기거나 놓은 뒤 건축 모드를 나갈 때, 게임의 회전 키를 누를 때는 어느 층에서든 카메라가 그대로 있습니다. 컷신, 사진 모드, 게임 시작, 튜토리얼, 다른 지도로 이동할 때는 평소처럼 카메라가 움직입니다. 이 설정이 켜져 있으면 StayOnStairs, StayAfterMenuClose, StayAfterBuildMode는 효과가 없습니다. 끄면 그 세 설정을 따릅니다."
+    },
+    "Camera.config.Snap.StayOnStairs": {
+      "en": "Keep the camera on the floor you are looking at when your character takes stairs or a ladder, instead of jumping to them. This only matters while you look at another floor (with the floor buttons, or F1 to F3). The game's center camera key (Space by default, or G with Time Control) still brings the camera back to your character. While OnlyCenterKeyFollows is on, this setting makes no difference.",
+      "zh": "角色走楼梯或爬梯子时，镜头留在你正在查看的楼层，不跳到角色身上。只在你查看其他楼层时起作用（用楼层按钮，或 F1 到 F3）。游戏的镜头跟随键（默认 Space，装了 Time Control 时为 G）仍会把镜头带回角色身上。开启 OnlyCenterKeyFollows 时，此项不起作用。",
+      "text": "캐릭터가 계단이나 사다리를 이용할 때 카메라가 캐릭터에게 옮겨 가지 않고 보고 있던 층에 머뭅니다. 층 버튼이나 F1~F3으로 다른 층을 보고 있을 때만 의미가 있습니다. 게임의 카메라 중앙 맞춤 키(기본 Space, Time Control이 있으면 G)를 누르면 여전히 카메라가 캐릭터에게 돌아옵니다. OnlyCenterKeyFollows가 켜져 있으면 이 설정은 효과가 없습니다."
+    },
+    "Camera.config.Snap.StayAfterMenuClose": {
+      "en": "Keep the camera on the floor you are looking at when an object's menu closes, instead of jumping back to your character's floor. While OnlyCenterKeyFollows is on, this setting makes no difference.",
+      "zh": "关闭物件的交互菜单时，镜头留在你正在查看的楼层，不跳回角色所在的楼层。开启 OnlyCenterKeyFollows 时，此项不起作用。",
+      "text": "사물의 메뉴를 닫을 때 카메라가 캐릭터가 있는 층으로 돌아가지 않고 보고 있던 층에 머뭅니다. OnlyCenterKeyFollows가 켜져 있으면 이 설정은 효과가 없습니다."
+    },
+    "Camera.config.Snap.StayAfterBuildMode": {
+      "en": "Keep the camera where it is when you leave build mode, instead of jumping back to your character. This only matters while you look at another floor. While OnlyCenterKeyFollows is on, this setting makes no difference.",
+      "zh": "退出规划模式时，镜头留在原处，不跳回角色身上。只在你查看其他楼层时起作用。开启 OnlyCenterKeyFollows 时，此项不起作用。",
+      "text": "건축 모드를 나갈 때 카메라가 캐릭터에게 돌아가지 않고 그 자리에 머뭅니다. 다른 층을 보고 있을 때만 의미가 있습니다. OnlyCenterKeyFollows가 켜져 있으면 이 설정은 효과가 없습니다."
+    },
+    "Camera.config.Zoom.Closest": {
+      "en": "How close the scroll wheel may bring the camera, as a share of the game's distance from your character, from 0.2 to 1. 0.5 is half the game's distance. The scroll wheel moves the camera itself closer or further away, so the edges of the screen don't stretch. With Closest and Farthest both at 1, the scroll wheel zooms the same as without the mod.",
+      "zh": "滚轮最多能把镜头拉到多近，按游戏原本到角色距离的比例计算，范围 0.2 到 1。0.5 是游戏距离的一半。滚轮会让镜头本身前后移动，画面边缘不会被拉伸。Closest 和 Farthest 都为 1 时，滚轮和没装模组时一样缩放。",
+      "text": "마우스 휠로 카메라를 얼마나 가까이 당길 수 있는지 정합니다. 캐릭터와의 게임 기본 거리에 대한 비율이며, 범위는 0.2부터 1까지입니다. 0.5는 기본 거리의 절반입니다. 휠을 돌리면 카메라 자체가 가까워지거나 멀어지므로 화면 가장자리가 늘어나지 않습니다. Closest와 Farthest가 둘 다 1이면 모드가 없을 때와 똑같이 확대됩니다."
+    },
+    "Camera.config.Zoom.Farthest": {
+      "en": "How far the scroll wheel may move the camera away, as a multiple of the game's distance from your character, from 1 to 10. 3 is three times the game's distance.",
+      "zh": "滚轮最多能把镜头拉到多远，按游戏原本到角色距离的倍数计算，范围 1 到 10。3 是游戏距离的三倍。",
+      "text": "마우스 휠로 카메라를 얼마나 멀리 보낼 수 있는지 정합니다. 캐릭터와의 게임 기본 거리에 대한 배수이며, 범위는 1부터 10까지입니다. 3은 기본 거리의 세 배입니다."
+    },
+    "Camera.config.Zoom.ScrollSpeed": {
+      "en": "How far each scroll wheel notch moves the camera, from 0.1 to 5. At 1, each notch moves it a tenth of its distance from your character, and 2 moves it twice as far. The game counts at most five notches at a time, so on a fast wheel high values may zoom no further than lower ones.",
+      "zh": "滚轮每滚一格镜头移动多少，范围 0.1 到 5。为 1 时每格移动当前距离的十分之一，2 是两倍。游戏每次最多只算五格，所以在一次会滚好几格的滚轮上，数值调高也可能不会缩放得更多。",
+      "text": "마우스 휠 한 칸마다 카메라가 얼마나 움직이는지 정합니다. 범위는 0.1부터 5까지입니다. 1이면 한 칸마다 캐릭터와의 거리의 10분의 1만큼 움직이고, 2면 그 두 배로 움직입니다. 게임은 한 번에 최대 다섯 칸까지만 세므로, 빠르게 도는 휠에서는 값을 높여도 낮은 값보다 더 확대되지 않을 수 있습니다."
+    }
+  }
+}

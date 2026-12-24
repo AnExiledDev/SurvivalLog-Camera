@@ -5,7 +5,7 @@ Required items: Exiled's Toolkit (3857695440) and Mod Manager (3857707463).
 Description (Steam BBCode):
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857711972][img]https://sldb.core-directive.com/media/steam/needs-bepinex.png?v=2[/img][/url]
 [img]https://sldb.core-directive.com/media/steam/save/1-save-safe.png?v=2[/img]
-[img]https://sldb.core-directive.com/media/steam/languages.png?v=1[/img]
+[img]https://sldb.core-directive.com/media/steam/languages-6.png?v=1[/img]
 [url=https://sldb.core-directive.com/mods/camera/]This mod's page and the install guide in your language / 中文模组页面和安装教程 / 한국어 설치 가이드 / 日本語の導入ガイド / Как установить (на русском) / Guide d'installation en français[/url]
 
 [h2]Before you subscribe[/h2]
@@ -14,7 +14,7 @@ Description (Steam BBCode):
 [*]It also needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.19.0 or later and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 or later. Mod Manager also lets you change the settings in game.[/*]
 [*]BepInEx mods can do anything on your PC, and nobody checks them. Only install mods from authors you trust.[/*]
 [*]Subscribing doesn't put it in the game, and unsubscribing doesn't take it out. The guide shows how.[/*]
-[*]Made for Survival Log 1.2.24330. A game update can break it until the mod is updated.[/*]
+[*]Made for Survival Log 1.2.24806. A game update can break it until the mod is updated.[/*]
 [/list]
 
 Survival Log's camera looks at your character from one fixed angle and snaps back whenever they take the stairs, a menu closes or build mode ends. Camera lets you move it the way most games do, and keeps it where you put it. It only moves the camera. It never changes your character, the world or a save.
@@ -27,6 +27,7 @@ Survival Log's camera looks at your character from one fixed angle and snaps bac
 [*][b]No more snapping:[/b] stairs, menus and build mode leave your view alone. Only the center camera key brings it back.[/*]
 [*][b]Works on expeditions.[/b] Photo mode and cutscenes use the game's view, then yours comes back.[/*]
 [*][b]Change or turn off any key.[/b] Keys do nothing while you type.[/*]
+[*][b]Settings in six languages[/b] on Mod Manager's Mods screen: English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in Exiled's Toolkit's Language setting.[/*]
 [/list]
 
 [h2]What it touches[/h2]
@@ -46,7 +47,7 @@ For bugs, send BepInEx\LogOutput.log and BepInEx\camera.log.
 [*]还需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.19.0 或更高版本和 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 或更高版本。Mod Manager 还可以让你在游戏里修改设置。[/*]
 [*]BepInEx 模组能在你的电脑上做任何事，且无人审核。只安装你信任的作者的模组。[/*]
 [*]订阅不会把它装进游戏，取消订阅也不会移除它。教程里有做法。[/*]
-[*]适用于 Survival Log 1.2.24330。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]适用于 Survival Log 1.2.24806。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [/list]
 
 Survival Log 的镜头只从一个固定角度看着角色，每次走楼梯、关闭菜单或结束规划模式都会跳回角色身上。Camera 让你像大多数游戏一样移动镜头，并让它停在你放的位置。它只移动镜头，不会改变角色、世界或存档。
@@ -59,6 +60,7 @@ Survival Log 的镜头只从一个固定角度看着角色，每次走楼梯、�
 [*][b]不再跳回：[/b]走楼梯、关菜单和规划模式都不会动你的视角。只有镜头跟随键能把它带回来。[/*]
 [*][b]外出探索时也能用。[/b]拍照模式和过场动画使用游戏的视角，结束后你的视角会回来。[/*]
 [*][b]每个按键都可以更改或关闭。[/b]打字时按键不起作用。[/*]
+[*][b]设置有六种语言，[/b]在 Mod Manager 的「模组」界面显示：英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本。游戏没有法语翻译包，想用法语请在 Exiled's Toolkit 的「Language」设置中选择。[/*]
 [/list]
 
 [h2]会用到什么[/h2]
