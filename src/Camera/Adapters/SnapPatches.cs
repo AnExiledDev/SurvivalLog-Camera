@@ -23,6 +23,12 @@ internal static class SnapPatches
 {
     private static readonly SnapScope Scope = new();
 
+    /// <summary>
+    /// Whether the game is reading its camera keys or a touch drag. Kept apart from Scope because CameraManager.Update
+    /// covers far more than the keys, and marking all of it there would change what the guard decides about other requests.
+    /// </summary>
+    private static readonly SnapScope KeyScope = new();
+
     private static SnapToggles _toggles;
     private static Action<string> _logFileOnly = _ => { };
     private static PatchKit? _hooks;
@@ -110,9 +116,14 @@ internal static class SnapPatches
 
     /// <summary>
     /// The center key, the rotate keys and the camera button all toggle the camera mode through the same reducer. The
-    /// keys reach it through LogicAdapter.OnCameraModeChanged; the button calls the toggle action directly, so an
-    /// action sent from outside OnCameraModeChanged is the button. Without the key mark every key would count as the
-    /// button, so the button is only timed when that mark is in place.
+    /// keys reach it through the CameraModeChanged event, which CameraManager sends from Update and a touch drag from
+    /// OnTouchCameraChange, and the game handles it on the same call stack. The button calls the toggle action
+    /// directly, so an action sent from outside those two is the button. Without the key marks every key would count as
+    /// the button, so the button is only timed when both are in place. LogicAdapter.OnCameraModeChanged, which handles
+    /// the event, can't be hooked safely: since 1.2.25264 it has a jump in its first bytes.
+    /// One more method sends the event: OnDefenseShareCameraRestore, when the player leaves someone else's home and
+    /// was following their character before. It is left unmarked on purpose, so it counts as the button and the
+    /// camera goes back to following.
     /// </summary>
     private static void MarkCameraToggle(PatchKit hooks)
     {
@@ -124,10 +135,12 @@ internal static class SnapPatches
         hooks.Patch(typeof(SnapPatches), typeof(Reducer_Web_CoreUI1), nameof(Reducer_Web_CoreUI1.Trigger_RA_CameraMode), prefix: nameof(EnterCameraToggle), finalizer: nameof(LeaveCameraToggle),
             done: "the game's camera mode toggle is watched on the second screen layout", consequence: toggleLost);
 
-        var isKeyMarked = hooks.Patch(typeof(SnapPatches), typeof(LogicAdapter), nameof(LogicAdapter.OnCameraModeChanged), prefix: nameof(EnterGameCameraKey), finalizer: nameof(LeaveGameCameraKey),
+        var areKeysMarked = hooks.Patch(typeof(SnapPatches), typeof(CameraManager), nameof(CameraManager.Update), prefix: nameof(EnterGameCameraKey), finalizer: nameof(LeaveGameCameraKey),
             done: "the game's camera keys are told apart from the camera button", consequence: buttonLost);
+        var isTouchMarked = hooks.Patch(typeof(SnapPatches), typeof(CameraManager), nameof(CameraManager.OnTouchCameraChange), prefix: nameof(EnterGameCameraKey), finalizer: nameof(LeaveGameCameraKey),
+            done: "dragging the view by touch is told apart from the camera button", consequence: buttonLost);
 
-        if (!isKeyMarked) return;
+        if (!areKeysMarked || !isTouchMarked) return;
 
         hooks.Patch(typeof(SnapPatches), typeof(Ac_CoreUI0_CameraMode), nameof(Ac_CoreUI0_CameraMode.SendAction), prefix: nameof(NoteCameraButton),
             done: "the camera button on the screen brings the camera back to your character", consequence: buttonLost);
@@ -174,9 +187,9 @@ internal static class SnapPatches
 
     private static void LeaveCameraToggle() => Leave(SnapSource.CameraToggle);
 
-    private static void EnterGameCameraKey() => Enter(SnapSource.GameCameraKey);
+    private static void EnterGameCameraKey() => Enter(SnapSource.GameCameraKey, KeyScope);
 
-    private static void LeaveGameCameraKey() => Leave(SnapSource.GameCameraKey);
+    private static void LeaveGameCameraKey() => Leave(SnapSource.GameCameraKey, KeyScope);
 
     private static void EnterCutscene() => Enter(SnapSource.Cutscene);
 
@@ -202,11 +215,11 @@ internal static class SnapPatches
     /// These run inside the game's stairs, menu, build and camera code, so a failure here must never reach it.
     /// Leave runs as a finalizer, so the mark is cleared even when the game's method throws.
     /// </summary>
-    private static void Enter(SnapSource source)
+    private static void Enter(SnapSource source, SnapScope? scope = null)
     {
         try
         {
-            Scope.Enter(source, UnityFrame.Count());
+            (scope ?? Scope).Enter(source, UnityFrame.Count());
         }
         catch (Exception ex)
         {
@@ -214,11 +227,11 @@ internal static class SnapPatches
         }
     }
 
-    private static void Leave(SnapSource source)
+    private static void Leave(SnapSource source, SnapScope? scope = null)
     {
         try
         {
-            Scope.Leave(source);
+            (scope ?? Scope).Leave(source);
         }
         catch (Exception ex)
         {
@@ -233,7 +246,7 @@ internal static class SnapPatches
         {
             var isCameraFree = WorldCamera.Existing()?._cameraMode_k__BackingField == CameraMode.Free;
 
-            if (SnapRules.IsCameraButtonFollowAsk(Scope.Active(UnityFrame.Count()), isCameraFree)) _buttonPressedAt = CameraKeys.Now;
+            if (SnapRules.IsCameraButtonFollowAsk(KeyScope.Active(UnityFrame.Count()), isCameraFree)) _buttonPressedAt = CameraKeys.Now;
         }
         catch (Exception ex)
         {

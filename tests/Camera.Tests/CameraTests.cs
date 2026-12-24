@@ -500,12 +500,11 @@ public class SnapTests
     }
 
     /// <summary>
-    /// The game's camera key path sends the toggle action, whose handler then asks for the new mode. The button check
-    /// runs as the action is sent and must see the key path; the camera request runs in the handler and must see the
-    /// toggle.
+    /// A camera request belongs to the innermost game method running when it is made, and the outer one counts again
+    /// once the inner one ends.
     /// </summary>
     [Fact]
-    public void The_camera_toggle_inside_the_camera_key_path_is_the_innermost_scope()
+    public void A_scope_inside_another_counts_until_it_ends()
     {
         var scope = new SnapScope();
 
