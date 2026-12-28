@@ -183,7 +183,9 @@ internal static class ViewPatches
             NoteModeChange(mode);
 
             var deltaTime = float.IsFinite(__1) ? Math.Clamp(__1, 0f, MaxStepSeconds) : 0f;
-            var (push, isResetPressed) = _suspension == Suspension.None ? ReadInput(__instance, settings, deltaTime) : (ViewPush.None, false);
+            // The aquarium's close-up is a camera of its own that ends back on this one, so the view stays put behind it.
+            var isInputTaken = _suspension == Suspension.None && !__instance._isAquariumView;
+            var (push, isResetPressed) = isInputTaken ? ReadInput(__instance, settings, deltaTime) : (ViewPush.None, false);
 
             ClearMouse();
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.12
+
+- Made for Survival Log 1.3.25706.
+- Fixed: turning or zooming the camera while you look into the Small Aquarium no longer moves your normal view.
+
 ## 0.4.11
 
 - Made for Survival Log 1.2.25264.
