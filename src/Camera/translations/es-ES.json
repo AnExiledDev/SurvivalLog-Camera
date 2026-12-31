@@ -1,0 +1,169 @@
+{
+  "format": 1,
+  "language": "es-ES",
+  "name": "Español",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "Camera.about.Name": {
+      "en": "Camera",
+      "zh": "自由镜头",
+      "text": "Camera"
+    },
+    "Camera.about.Description": {
+      "en": "Turn the camera all the way around your character, tilt it, raise and lower it, and move it closer or further away. It stays where you put it until you press the center camera key.",
+      "zh": "让镜头绕着角色转一整圈，还能倾斜、升高、降低，拉近或拉远。镜头会留在你放的位置，直到你按下镜头跟随键。",
+      "text": "Gira la cámara por completo alrededor de tu personaje, inclínala, súbela y bájala, y acércala o aléjala. Se queda donde la pongas hasta que pulses la tecla de centrar la cámara."
+    },
+    "Camera.config.Height.Min": {
+      "en": "How far the lower key (PageDown by default) may take the camera below the game's height, in metres, from 0 to -50.",
+      "zh": "降低键（默认 PageDown）最多能把镜头降到游戏原本高度以下多少米，范围 0 到 -50。",
+      "text": "Cuánto puede bajar la cámara la tecla de bajar (PageDown por defecto) por debajo de la altura del juego, en metros, de 0 a -50."
+    },
+    "Camera.config.Height.Max": {
+      "en": "How far the raise key (PageUp by default) may lift the camera above the game's height, in metres, from 0 to 100.",
+      "zh": "升高键（默认 PageUp）最多能把镜头升到游戏原本高度以上多少米，范围 0 到 100。",
+      "text": "Cuánto puede subir la cámara la tecla de subir (PageUp por defecto) por encima de la altura del juego, en metros, de 0 a 100."
+    },
+    "Camera.config.Height.Speed": {
+      "en": "How fast the raise and lower keys move the camera, in metres a second, from 0.1 to 100.",
+      "zh": "升高键和降低键移动镜头的速度，单位是米每秒，范围 0.1 到 100。",
+      "text": "A qué velocidad mueven la cámara las teclas de subir y bajar, en metros por segundo, de 0.1 a 100."
+    },
+    "Camera.config.Keys.RotateLeftKey": {
+      "en": "The key that turns the camera left. It does nothing while [Rotate] Enabled is off. Game means the game's rotate-left key, which is Period (.) unless you changed it in the game's key settings. A key the game or another mod already uses is turned off. You can also write a Unity key name such as F, Keypad8 or Mouse3, or None to turn it off.",
+      "zh": "让镜头向左转的键。[Rotate] 中的 Enabled 关闭时不起作用。Game 表示使用游戏的镜头左转键，默认是 Period（.），除非你在游戏设置的按键页改过。游戏或其他模组已经在用的键会被关闭。也可以填 Unity 按键名，例如 F、Keypad8 或 Mouse3，填 None 则关闭。",
+      "text": "La tecla que gira la cámara a la izquierda. No hace nada mientras [Rotate] Enabled esté desactivado. Game es la tecla de girar a la izquierda del juego, que es el punto (.) salvo que la hayas cambiado en los ajustes de teclas del juego. Si el juego u otro mod ya usa una tecla, aquí se desactiva. También puedes escribir el nombre de una tecla de Unity, como F, Keypad8 o Mouse3, o None para desactivarla."
+    },
+    "Camera.config.Keys.RotateRightKey": {
+      "en": "The key that turns the camera right. It does nothing while [Rotate] Enabled is off. Game means the game's rotate-right key, which is Comma (,) unless you changed it in the game's key settings. A key the game or another mod already uses is turned off. None turns it off.",
+      "zh": "让镜头向右转的键。[Rotate] 中的 Enabled 关闭时不起作用。Game 表示使用游戏的镜头右转键，默认是 Comma（,），除非你在游戏设置的按键页改过。游戏或其他模组已经在用的键会被关闭。填 None 则关闭。",
+      "text": "La tecla que gira la cámara a la derecha. No hace nada mientras [Rotate] Enabled esté desactivado. Game es la tecla de girar a la derecha del juego, que es la coma (,) salvo que la hayas cambiado en los ajustes de teclas del juego. Si el juego u otro mod ya usa una tecla, aquí se desactiva. None la desactiva."
+    },
+    "Camera.config.Keys.TiltUpKey": {
+      "en": "The key that tilts the camera steeper, toward looking straight down. It does nothing while [Rotate] Enabled is off. A key the game or another mod already uses is turned off. None turns it off.",
+      "zh": "让镜头变陡（更接近垂直向下看）的键。[Rotate] 中的 Enabled 关闭时不起作用。游戏或其他模组已经在用的键会被关闭。填 None 则关闭。",
+      "text": "La tecla que inclina más la cámara, hasta mirar casi recto hacia abajo. No hace nada mientras [Rotate] Enabled esté desactivado. Si el juego u otro mod ya usa una tecla, aquí se desactiva. None la desactiva."
+    },
+    "Camera.config.Keys.TiltDownKey": {
+      "en": "The key that tilts the camera flatter, toward the horizon. It does nothing while [Rotate] Enabled is off. A key the game or another mod already uses is turned off. None turns it off.",
+      "zh": "让镜头变平（更接近水平线）的键。[Rotate] 中的 Enabled 关闭时不起作用。游戏或其他模组已经在用的键会被关闭。填 None 则关闭。",
+      "text": "La tecla que inclina menos la cámara, hacia el horizonte. No hace nada mientras [Rotate] Enabled esté desactivado. Si el juego u otro mod ya usa una tecla, aquí se desactiva. None la desactiva."
+    },
+    "Camera.config.Keys.RaiseKey": {
+      "en": "The key that lifts the camera. A key the game or another mod already uses is turned off. None turns it off.",
+      "zh": "升高镜头的键。游戏或其他模组已经在用的键会被关闭。填 None 则关闭。",
+      "text": "La tecla que sube la cámara. Si el juego u otro mod ya usa una tecla, aquí se desactiva. None la desactiva."
+    },
+    "Camera.config.Keys.LowerKey": {
+      "en": "The key that lowers the camera. A key the game or another mod already uses is turned off. None turns it off.",
+      "zh": "降低镜头的键。游戏或其他模组已经在用的键会被关闭。填 None 则关闭。",
+      "text": "La tecla que baja la cámara. Si el juego u otro mod ya usa una tecla, aquí se desactiva. None la desactiva."
+    },
+    "Camera.config.Keys.ResetKey": {
+      "en": "The key that resets the camera's angle, height and zoom to default. A key the game or another mod already uses is turned off. None turns it off.",
+      "zh": "把镜头的角度、高度和缩放恢复默认的键。游戏或其他模组已经在用的键会被关闭。填 None 则关闭。",
+      "text": "La tecla que restablece el ángulo, la altura y el zoom de la cámara. Si el juego u otro mod ya usa una tecla, aquí se desactiva. None la desactiva."
+    },
+    "Camera.config.Keys.CenterKeyResetsView": {
+      "en": "When you press the game's center camera key (Space by default, or G with Time Control), also reset the camera's angle, height and zoom to default.",
+      "zh": "按下游戏的镜头跟随键（默认 Space，装了 Time Control 时为 G）时，同时把镜头的角度、高度和缩放恢复默认。",
+      "text": "Al pulsar la tecla de centrar la cámara del juego (Espacio por defecto, o G con Time Control), restablece también el ángulo, la altura y el zoom de la cámara."
+    },
+    "Camera.config.Rotate.Enabled": {
+      "en": "Turn the camera all the way around your character and tilt it up and down. To turn, hold the middle mouse button and drag, or hold the game's rotate keys, Period (.) and Comma (,). To tilt, drag up and down, or hold Insert or Delete. When this is off, only the game's rotate keys turn the camera, the same as without the mod, and you can't tilt it. Raising and lowering still work.",
+      "zh": "让镜头绕着角色转一整圈，并可上下倾斜。转动：按住鼠标中键拖动，或按住游戏的镜头转向键 Period（.）和 Comma（,）。倾斜：上下拖动，或按住 Insert 或 Delete。关闭后，只有游戏的镜头转向键能转动镜头，和没装模组时一样，也不能倾斜。升高和降低仍然可用。",
+      "text": "Gira la cámara por completo alrededor de tu personaje e inclínala hacia arriba y hacia abajo. Para girar, mantén pulsado el botón central del ratón y arrastra, o mantén pulsadas las teclas de girar del juego, punto (.) y coma (,). Para inclinar, arrastra hacia arriba y hacia abajo, o mantén pulsada Insert o Delete. Si está desactivado, solo las teclas de girar del juego giran la cámara, igual que sin el mod, y no puedes inclinarla. Subir y bajar sigue funcionando."
+    },
+    "Camera.config.Rotate.MouseButton": {
+      "en": "The mouse button you hold and drag to turn and tilt the camera: Middle, Right or None. Drag left and right to turn, up and down to tilt. Dragging with this button no longer moves the camera across the map.",
+      "zh": "按住并拖动来转动和倾斜镜头的鼠标键：Middle（中键）、Right（右键）或 None（不用鼠标）。左右拖动转向，上下拖动倾斜。用这个键拖动时，不再平移镜头。",
+      "text": "El botón del ratón que mantienes pulsado y arrastras para girar e inclinar la cámara: Middle, Right o None. Arrastra a izquierda y derecha para girar, y arriba y abajo para inclinar. Arrastrar con este botón ya no desplaza la cámara por el mapa."
+    },
+    "Camera.config.Rotate.MouseSensitivity": {
+      "en": "How many degrees the camera turns for each pixel you drag, from 0.01 to 5. Higher turns faster.",
+      "zh": "每拖动一个像素，镜头转动多少度，范围 0.01 到 5。数值越大，转得越快。",
+      "text": "Cuántos grados gira la cámara por cada píxel que arrastras, de 0.01 a 5. Cuanto más alto, más rápido gira."
+    },
+    "Camera.config.Rotate.InvertX": {
+      "en": "Turn the other way when you drag left and right.",
+      "zh": "左右拖动时，反方向转动。",
+      "text": "Gira al revés cuando arrastras a izquierda y derecha."
+    },
+    "Camera.config.Rotate.InvertY": {
+      "en": "Tilt the other way when you drag up and down.",
+      "zh": "上下拖动时，反方向倾斜。",
+      "text": "Inclina al revés cuando arrastras arriba y abajo."
+    },
+    "Camera.config.Rotate.YawLimit": {
+      "en": "How far the camera may turn to each side of the game's angle, in degrees. 0 lets it turn all the way round.",
+      "zh": "镜头从游戏原本的角度向左右各能转多少度。0 表示可以转一整圈。",
+      "text": "Cuánto puede girar la cámara a cada lado del ángulo del juego, en grados. Con 0 puede dar la vuelta completa."
+    },
+    "Camera.config.Rotate.PitchMin": {
+      "en": "The flattest the camera may look, in degrees below the horizon, from 5 to 89. The game's angle is always allowed.",
+      "zh": "镜头最平能到的角度，即低于水平线多少度，范围 5 到 89。游戏原本的角度总是允许的。",
+      "text": "La inclinación mínima de la cámara, en grados por debajo del horizonte, de 5 a 89. El ángulo del juego siempre está permitido."
+    },
+    "Camera.config.Rotate.PitchMax": {
+      "en": "The steepest the camera may look, in degrees below the horizon, from 5 to 89. 90 would be straight down.",
+      "zh": "镜头最陡能到的角度，即低于水平线多少度，范围 5 到 89。90 是垂直向下看。",
+      "text": "La inclinación máxima de la cámara, en grados por debajo del horizonte, de 5 a 89. 90 sería mirar recto hacia abajo."
+    },
+    "Camera.config.Rotate.KeyRotateSpeed": {
+      "en": "How fast the rotate keys (Period and Comma by default) turn the camera, in degrees a second, from 1 to 720.",
+      "zh": "转向键（默认 Period 和 Comma）转动镜头的速度，单位是度每秒，范围 1 到 720。",
+      "text": "A qué velocidad giran la cámara las teclas de girar (el punto y la coma por defecto), en grados por segundo, de 1 a 720."
+    },
+    "Camera.config.Rotate.KeyTiltSpeed": {
+      "en": "How fast the tilt keys (Insert and Delete by default) tilt the camera, in degrees a second, from 1 to 720.",
+      "zh": "倾斜键（默认 Insert 和 Delete）倾斜镜头的速度，单位是度每秒，范围 1 到 720。",
+      "text": "A qué velocidad inclinan la cámara las teclas de inclinar (Insert y Delete por defecto), en grados por segundo, de 1 a 720."
+    },
+    "Camera.config.Rotate.AllowInBuildMode": {
+      "en": "Keep your turned view in build mode, and keep turning and tilting there. When this is off, the view eases back to the game's angle while you build, and your view comes back when you leave build mode.",
+      "zh": "在规划模式中保留你转好的视角，也可以继续转动和倾斜。关闭后，规划时镜头会慢慢回到游戏原本的角度，退出规划模式后再回到你的视角。",
+      "text": "Mantén tu vista girada en el modo construcción y sigue girando e inclinando allí. Si está desactivado, la vista vuelve poco a poco al ángulo del juego mientras construyes, y recuperas la tuya al salir del modo construcción."
+    },
+    "Camera.config.Smoothing.Rate": {
+      "en": "How quickly the camera catches up to where you turned it, from 0 to 60. Higher is snappier, and 0 moves it at once.",
+      "zh": "镜头跟上你转到的位置有多快，范围 0 到 60。数值越大越干脆，0 表示立刻到位。",
+      "text": "Con qué rapidez llega la cámara a donde la has girado, de 0 a 60. Cuanto más alto, más rápida es la respuesta, y con 0 se mueve al instante."
+    },
+    "Camera.config.Snap.OnlyCenterKeyFollows": {
+      "en": "Once you have moved the camera away from your character, only the game's center camera key (Space by default, or G with Time Control) and the camera button on the screen bring it back to them. Stairs and ladders, closing a menu, leaving build mode after moving or placing something and the game's rotate keys all leave the camera where it is, on any floor. Cutscenes, photo mode, starting a game, the tutorial and travelling to another map still move the camera like they normally do. While this is on, StayOnStairs, StayAfterMenuClose and StayAfterBuildMode make no difference. When it is off, those three settings decide.",
+      "zh": "你把镜头从角色身上移开后，只有游戏的镜头跟随键（默认 Space，装了 Time Control 时为 G）和屏幕上的镜头按钮能把镜头带回角色身上。在任何楼层，走楼梯或爬梯子、关闭菜单、移动或摆放物件后退出规划模式，以及按游戏的镜头转向键，都会让镜头留在原处。过场动画、拍照模式、进入游戏、新手引导和前往其他地图时，镜头仍会照常移动。开启时，StayOnStairs、StayAfterMenuClose 和 StayAfterBuildMode 不起作用。关闭后，由这三项决定。",
+      "text": "Cuando has alejado la cámara de tu personaje, solo la devuelven a él la tecla de centrar la cámara del juego (Espacio por defecto, o G con Time Control) y el botón de cámara de la pantalla. Usar escaleras normales o de mano, cerrar un menú, salir del modo construcción tras mover o colocar algo y las teclas de girar del juego dejan la cámara donde está, en cualquier piso. Las cinemáticas, el modo foto, empezar una partida, el tutorial y viajar a otro mapa siguen moviendo la cámara como siempre. Mientras esto está activado, StayOnStairs, StayAfterMenuClose y StayAfterBuildMode no cambian nada. Si está desactivado, deciden esos tres ajustes."
+    },
+    "Camera.config.Snap.StayOnStairs": {
+      "en": "Keep the camera on the floor you are looking at when your character takes stairs or a ladder, instead of jumping to them. This only matters while you look at another floor (with the floor buttons, or F1 to F3). The game's center camera key (Space by default, or G with Time Control) still brings the camera back to your character. While OnlyCenterKeyFollows is on, this setting makes no difference.",
+      "zh": "角色走楼梯或爬梯子时，镜头留在你正在查看的楼层，不跳到角色身上。只在你查看其他楼层时起作用（用楼层按钮，或 F1 到 F3）。游戏的镜头跟随键（默认 Space，装了 Time Control 时为 G）仍会把镜头带回角色身上。开启 OnlyCenterKeyFollows 时，此项不起作用。",
+      "text": "Mantén la cámara en el piso que estás mirando cuando tu personaje usa unas escaleras normales o de mano, en lugar de saltar hasta él. Solo importa mientras miras otro piso (con los botones de piso, o de F1 a F3). La tecla de centrar la cámara del juego (Espacio por defecto, o G con Time Control) sigue devolviendo la cámara a tu personaje. Mientras OnlyCenterKeyFollows está activado, este ajuste no cambia nada."
+    },
+    "Camera.config.Snap.StayAfterMenuClose": {
+      "en": "Keep the camera on the floor you are looking at when an object's menu closes, instead of jumping back to your character's floor. While OnlyCenterKeyFollows is on, this setting makes no difference.",
+      "zh": "关闭物件的交互菜单时，镜头留在你正在查看的楼层，不跳回角色所在的楼层。开启 OnlyCenterKeyFollows 时，此项不起作用。",
+      "text": "Mantén la cámara en el piso que estás mirando cuando se cierra el menú de un objeto, en lugar de volver al piso de tu personaje. Mientras OnlyCenterKeyFollows está activado, este ajuste no cambia nada."
+    },
+    "Camera.config.Snap.StayAfterBuildMode": {
+      "en": "Keep the camera where it is when you leave build mode, instead of jumping back to your character. This only matters while you look at another floor. While OnlyCenterKeyFollows is on, this setting makes no difference.",
+      "zh": "退出规划模式时，镜头留在原处，不跳回角色身上。只在你查看其他楼层时起作用。开启 OnlyCenterKeyFollows 时，此项不起作用。",
+      "text": "Mantén la cámara donde está al salir del modo construcción, en lugar de volver a tu personaje. Solo importa mientras miras otro piso. Mientras OnlyCenterKeyFollows está activado, este ajuste no cambia nada."
+    },
+    "Camera.config.Zoom.Closest": {
+      "en": "How close the scroll wheel may bring the camera, as a share of the game's distance from your character, from 0.2 to 1. 0.5 is half the game's distance. The scroll wheel moves the camera itself closer or further away, so the edges of the screen don't stretch. With Closest and Farthest both at 1, the scroll wheel zooms the same as without the mod.",
+      "zh": "滚轮最多能把镜头拉到多近，按游戏原本到角色距离的比例计算，范围 0.2 到 1。0.5 是游戏距离的一半。滚轮会让镜头本身前后移动，画面边缘不会被拉伸。Closest 和 Farthest 都为 1 时，滚轮和没装模组时一样缩放。",
+      "text": "Cuánto puede acercar la cámara la rueda del ratón, como parte de la distancia del juego a tu personaje, de 0.2 a 1. 0.5 es la mitad de la distancia del juego. La rueda acerca o aleja la propia cámara, así que los bordes de la pantalla no se deforman. Con Closest y Farthest en 1, el zoom de la rueda es igual que sin el mod."
+    },
+    "Camera.config.Zoom.Farthest": {
+      "en": "How far the scroll wheel may move the camera away, as a multiple of the game's distance from your character, from 1 to 10. 3 is three times the game's distance.",
+      "zh": "滚轮最多能把镜头拉到多远，按游戏原本到角色距离的倍数计算，范围 1 到 10。3 是游戏距离的三倍。",
+      "text": "Cuánto puede alejar la cámara la rueda del ratón, como múltiplo de la distancia del juego a tu personaje, de 1 a 10. 3 es el triple de la distancia del juego."
+    },
+    "Camera.config.Zoom.ScrollSpeed": {
+      "en": "How far each scroll wheel notch moves the camera, from 0.1 to 5. At 1, each notch moves it a tenth of its distance from your character, and 2 moves it twice as far. The game counts at most five notches at a time, so on a fast wheel high values may zoom no further than lower ones.",
+      "zh": "滚轮每滚一格镜头移动多少，范围 0.1 到 5。为 1 时每格移动当前距离的十分之一，2 是两倍。游戏每次最多只算五格，所以在一次会滚好几格的滚轮上，数值调高也可能不会缩放得更多。",
+      "text": "Cuánto mueve la cámara cada paso de la rueda del ratón, de 0.1 a 5. Con 1, cada paso la mueve una décima parte de su distancia a tu personaje, y con 2 la mueve el doble. El juego cuenta como máximo cinco pasos a la vez, así que con una rueda rápida los valores altos pueden no dar más zoom que los bajos."
+    }
+  }
+}

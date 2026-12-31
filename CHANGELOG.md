@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.13
+
+- The settings are now in Spanish too. This is a machine translation. For Spanish you need Exiled's Toolkit 0.53.1 or later.
+
 ## 0.4.12
 
 - Made for Survival Log 1.3.25706.
